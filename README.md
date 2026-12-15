@@ -4,6 +4,10 @@
 
 **Multiclass (Low / Medium / High) mental health risk prediction from survey data, with three models compared and a Gradio demo app.**
 
+<a href="https://youtu.be/VCkYcj3GoHY"><img src="https://img.youtube.com/vi/VCkYcj3GoHY/hqdefault.jpg" width="480" alt="Watch the presentation on YouTube"></a>
+
+**[🎥 Watch the presentation on YouTube](https://youtu.be/VCkYcj3GoHY)**
+
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow%20%2F%20Keras-FF6F00?logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
